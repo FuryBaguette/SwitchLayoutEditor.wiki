@@ -1,4 +1,4 @@
-![Editor with an opened BFLYT file](https://github.com/FuryBaguette/SwitchLayoutEditor/blob/master/LayoutEditing.png)
+![Editor with an opened BFLYT file](https://github.com/FuryBaguette/SwitchLayoutEditor/blob/master/Screenshots/LayoutEditing.png)
 
 Now that you've opened a file to edit, here's a quick explanation on what you see:
 
