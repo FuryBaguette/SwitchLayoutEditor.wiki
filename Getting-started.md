@@ -14,4 +14,6 @@ If you opened a szs file:
 
 You should now be set to edit a layout.
 
-Continue with [Editing Layout]()
+![Editor with an opened BFLYT from a SZS file](https://github.com/FuryBaguette/SwitchLayoutEditor/blob/master/Szs-loading.png)
+
+Continue with [Layout Editing]()
