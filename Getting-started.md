@@ -10,7 +10,7 @@ After getting all the files needed, do the following:
 
 If you opened a szs file:
 
-+ Double click on the files in the list to edit them (if they're supported).
++ Double click on the files in the new window that appeared to edit them (if they're supported).
 
 You should now be set to edit a layout.
 
