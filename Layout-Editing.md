@@ -29,3 +29,5 @@ Here are the properties of the selected pane, you can edit any of them.
 **ViewInEditor** - Hide/show an element from the preview
 
 **Visible** - Hide/show an element from the layout
+
+Continue to [Saving your changes](https://github.com/FuryBaguette/SwitchLayoutEditor/wiki/Saving-changes)
