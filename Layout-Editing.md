@@ -30,4 +30,15 @@ Here are the properties of the selected pane, you can edit any of them.
 
 **Visible** - Hide/show an element from the layout
 
+### Layout preview (right side of screen)
+![Layout preview](https://github.com/FuryBaguette/SwitchLayoutEditor/blob/master/Screenshots/Dragging.gif)
+
+**The green box** represents the screen bounds, it has the screen size.
+
+**Moving the view**: to move the view just click anywhere in the canvas and drag
+
+**Dragging elements**: Select a pane in the tree view, it will be highlighted in red in the preview, then while keeping CTRL pressed, click and drag it on the canvas.
+
+**Zoom** in and out of the preview by using the trackbar on the bottom left corner of the window
+
 Continue to [Saving your changes](https://github.com/FuryBaguette/SwitchLayoutEditor/wiki/Saving-changes)
