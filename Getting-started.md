@@ -11,7 +11,7 @@ After getting all the files needed, do the following:
 
 If you opened a szs file:
 
-+ Double click on the files in the new window that appeared to edit them (if they're supported).
++ Follow the guide on [this page](https://github.com/FuryBaguette/SwitchLayoutEditor/wiki/Use-the-SZS-Editor)
 
 You should now be set to [edit a layout](https://github.com/FuryBaguette/SwitchLayoutEditor/wiki/Layout-Editing).
 
