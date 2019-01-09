@@ -6,7 +6,7 @@ Now that you've opened a file to edit, here's a quick explanation on what you se
 ![Panes menu](https://github.com/FuryBaguette/SwitchLayoutEditor/blob/master/Screenshots/PaneMenu.png)
 
 Here you can see all the panes that are contained in the file, each represent an element on the Switch screen.
-Some of the panes have children panes, click on the + sign or double click the pane name to reveal them.
+Some of the panes have child panes, click on the + sign or double click the pane name to reveal them.
 Click on one of the panes to start editing it.
 
 ### Bottom Left side menu (outlined in green)
@@ -16,7 +16,7 @@ Here are the properties of the selected pane, you can edit any of them.
 
 **OriginX / OriginY** - This is the point from which the xy coordinates are added or subtracted, by default this is set to the center of the element
 
-**ParentOriginX / ParentOriginY** - This is the point from which the xy coordinates are added or subtracted base on the parents position, by default this is set to the center of the element
+**ParentOriginX / ParentOriginY** - This is the point from which the xy coordinates are added or subtracted based on the parent's position, by default this is set to the center of the element
 
 **Position** - Edit the position of the element (based on origin)
 
@@ -29,5 +29,3 @@ Here are the properties of the selected pane, you can edit any of them.
 **ViewInEditor** - Hide/show an element from the preview
 
 **Visible** - Hide/show an element from the layout
-
-WIP
