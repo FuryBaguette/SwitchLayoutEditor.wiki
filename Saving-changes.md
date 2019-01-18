@@ -11,11 +11,8 @@
 
 You can also use the SZS Editor to Rename/Extract/Replace/Add files/Extract any assets in the SZS. [Here](https://github.com/FuryBaguette/SwitchLayoutEditor/wiki/Use-the-SZS-Editor) is a small guide on how to use it.
 
-Now that you're all done editing and saving your files, you may want to create a theme you can share:
-+ Download the [SwitchThemeInjector](https://github.com/exelix11/SwitchThemeInjector/releases)
-+ Open the exe
-+ Click on "Open SZS" and select your edited file
-+ Go to the advanced tab and click on "LAYOUT DIFF"
-+ Open an original szs file without edits
-+ The injector will now ask you to save your layout patch as a JSON file, for later use with the injector save the file in the "Layouts" folder of the injector.
+Now that you're all done editing and saving your files, you may want to create a nxtheme:
++ In the SZS Editor or the main window, click on: Tools -> Layout Diff
++ Select which SZS file in the edited one and also select an original file
++ The Editor will now ask you to save your layout patch as a JSON file, for later use with the injector save the file in the "Layouts" folder of the injector.
 You can now follow [this guide](https://nh-server.github.io/switch-guide/extras/theming/) to build a theme pack that you can share and install easily on your Switch !
