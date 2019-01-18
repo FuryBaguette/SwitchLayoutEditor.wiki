@@ -41,4 +41,19 @@ Here are the properties of the selected pane, you can edit any of them.
 
 **Zoom** in and out of the preview by using the trackbar on the bottom left corner of the window
 
+### Settings menu
+![Settings menu](https://github.com/FuryBaguette/SwitchLayoutEditor/blob/master/Screenshots/Settings.png)
+
+*To change a color setting, click on the colored button.*
+
+**Pane Color**: Sets pane preview bounding boxes color.
+
+**Selected Color**: Sets the selected pane preview bounding box color.
+
+**Outline Color**: Sets the color of Switch screen outline
+
+**Set Background Image**: Choose an image to show in the preview
+
+**Show image**: Show/Hide Background image from preview
+
 Continue to [Saving your changes](https://github.com/FuryBaguette/SwitchLayoutEditor/wiki/Saving-changes)
